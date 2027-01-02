@@ -1,0 +1,17 @@
+DOMAIN,sc-cdn.net
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN,sc-gw.com
+DOMAIN-SUFFIX,sc-gw.com
+DOMAIN,sc-static.net
+DOMAIN-SUFFIX,sc-static.net
+DOMAIN,snap-dev.net
+DOMAIN-SUFFIX,snap-dev.net
+DOMAIN,snap.com
+DOMAIN-SUFFIX,snap.com
+DOMAIN,snapads.com
+DOMAIN-SUFFIX,snapads.com
+DOMAIN,snapchat.com
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN,snapkit.co
+DOMAIN-SUFFIX,snapkit.co
+DOMAIN,impala-media-production.s3.amazonaws.com
